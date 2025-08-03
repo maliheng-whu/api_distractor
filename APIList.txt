@@ -1,0 +1,902 @@
+wantAgent.trigger
+
+startAbility(want: Want, options?: StartOptions)
+startAbility(want: Want, callback: AsyncCallback<void>)
+startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityByCall(want: Want)
+startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>)
+startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback<AbilityResult>)
+startAbilityForResult(want: Want, options?: StartOptions)
+startAbilityAsCaller(want: Want, options?: StartOptions)
+startAbilityAsCaller(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityForResultWithAccount(want: Want, accountId: number, options?: StartOptions)
+startAbilityForResultWithAccount(want: Want, accountId: number, callback: AsyncCallback<AbilityResult>)
+startAbilityForResultWithAccount(want: Want, accountId: number, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityWithAccount(want: Want, accountId: number, options?: StartOptions)
+startAbilityWithAccount(want: Want, accountId: number, callback: AsyncCallback<void>)
+startAbilityWithAccount(want: Want, accountId: number, options: StartOptions, callback: AsyncCallback<void>)
+startRecentAbility(want: Want, options?: StartOptions)
+startRecentAbility(want: Want, callback: AsyncCallback<void>)
+startRecentAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityByCallWithAccount(want: Want, accountId: number)
+startAbilityAsCaller(want: Want, callback: AsyncCallback<void>)
+openLink(link: string, options?: OpenLinkOptions, callback?: AsyncCallback<AbilityResult>)
+
+startAbility(want: Want, options?: StartOptions)
+startAbility(want: Want, callback: AsyncCallback<void>)
+startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityWithAccount(want: Want, accountId: number, options?: StartOptions)
+startAbilityWithAccount(want: Want, accountId: number, callback: AsyncCallback<void>)
+startAbilityWithAccount(want: Want, accountId: number, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityByCall(want: Want)
+startAbilityAsCaller(want: Want, options?: StartOptions)
+startAbilityAsCaller(want: Want, callback: AsyncCallback<void>)
+startAbilityAsCaller(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startRecentAbility(want: Want, options?: StartOptions)
+startRecentAbility(want: Want, callback: AsyncCallback<void>)
+startRecentAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityByCallWithAccount(want: Want, accountId: number)
+openLink(link:string, options?: OpenLinkOptions)
+
+
+startAbility(want: Want, options?: StartOptions)
+startAbility(want: Want, callback: AsyncCallback<void>)
+startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+startAbilityForResult(want: Want, callback: AsyncCallback<AbilityResult>)
+startAbilityForResult(want: Want, options: StartOptions, callback: AsyncCallback<AbilityResult>)
+startAbilityForResult(want: Want, options?: StartOptions)
+startAbilityForResultAsCaller(want: Want, options?: StartOptions)
+openLink(link:string, options?: OpenLinkOptions, callback?: AsyncCallback<AbilityResult>)
+openAtomicService(appId: string, options?: AtomicServiceOptions)
+
+startAbility(want: Want, callback: AsyncCallback<void>)
+
+
+startAbility(want: Want, callback: AsyncCallback<void>)
+
+
+startAbility(parameter: StartAbilityParameter, callback: AsyncCallback<number>)
+startAbilityForResult(parameter: StartAbilityParameter, callback: AsyncCallback<AbilityResult>)
+
+
+startAbility(want: Want, callback: AsyncCallback<void>)
+
+
+startAbility(want: Want)
+
+startAbility(want: Want)
+
+startAbility(want: Want, callback: AsyncCallback<void>)
+
+startAbility(want: Want, options: StartOptions, callback: AsyncCallback<void>)
+
+onShown
+
+DocumentViewPicker
+productViewManager.loadService
+
+productViewManager.loadProduct
+PhotoAccessHelper.createDeleteRequest
+
+PhotoAccessHelper. removeAssets
+
+PhotoAccessHelper.showAssetsCreationDialog
+
+PhotoAccessHelper.createAssetWithShortTermPermission
+
+PhotoAccessHelper.select
+
+scanBarcode.startScanForResult
+
+advertising.showAd
+
+	
+SystemShare.show
+
+sceneMap.chooseLocation
+
+sceneMap.queryLocation
+
+sceneMap.selectDistrict
+
+authentication.executeRequest.LoginWithHuaweiID
+
+authentication.executeRequest.AuthorizationWithHuaweiID
+
+extendService.verifyAccount
+
+extendService.startAccountCenter
+
+loginComponent.LoginWithHuaweiIDButton
+
+loginComponent.LoginPanel
+
+loginComponent.startFacialRecognitionVerification
+
+realName.startFacialRecognitionVerification
+
+shippingAddress.chooseAddress
+
+minorsProtection.verifyMinorsProtectionCredential
+
+minorsProtection.leadToTurnOnMinorsMode
+
+minorsProtection.leadToTurnOffMinorsMode
+
+TextInput
+
+UIAbilityContext.startAbilityByType
+
+UIExtensionContentSession.startAbilityByType
+
+UIExtensionAbility
+
+startChildProcess
+
+startArkChildProcess
+
+function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean, callback: AsyncCallback<void>): void;
+
+function verifyAbc(abcPaths: Array<string>, deleteOriginalFiles: boolean): Promise<void>;
+
+function deleteAbc(abcPath: string): Promise<void>;
+
+startAbility
+
+encodeInto(input?: string): Uint8Array;
+
+encodeIntoUint8Array(input: string, dest: Uint8Array): EncodeIntoUint8ArrayInfo;
+
+class RestrictedWorker extends ThreadWorker
+
+constructor(scriptURL: string, options?: WorkerOptions);
+
+ForEach
+
+OH_AVCodecBufferAttr
+
+connectDfs(networkId: string, listeners: DfsListeners)
+
+setSecurityLabel(path:string, type:DataLevel):Promise<void>
+
+setSecurityLabel(path:string, type:DataLevel, callback: AsyncCallback<void>):void
+
+setSecurityLabelSync(path:string, type:DataLevel):void
+
+getSecurityLabel(path:string, callback:AsyncCallback<string>): void
+
+getSecurityLabel(path:string):Promise<string>
+
+getSecurityLabelSync(path:string):string
+
+hidumper
+
+hidumper
+
+hiprofiler
+
+hiperf
+
+hdc
+
+MessageEvents
+
+interface CameraOutput
+release(callback: AsyncCallback<void>): void;
+release(): Promise<void>;
+interface PreviewOutput
+start(callback: AsyncCallback<void>): void;
+start(): Promise<void>;
+stop(callback: AsyncCallback<void>): void;
+stop(): Promise<void>;
+on(type: 'frameStart', callback: AsyncCallback<void>): void;
+off(type: 'frameStart', callback?: AsyncCallback<void>): void;
+on(type: 'frameEnd', callback: AsyncCallback<void>): void;
+off(type: 'frameEnd', callback?: AsyncCallback<void>): void;
+on(type: 'error', callback: ErrorCallback): void;
+off(type: 'error', callback?: ErrorCallback): void;
+getSupportedFrameRates(): Array<FrameRateRange>;
+setFrameRate(minFps: number, maxFps: number): void;
+getActiveFrameRate(): FrameRateRange;
+enum ImageRotation
+ROTATION_0 = 0
+ROTATION_90 = 90
+ROTATION_180 = 180
+ROTATION_270 = 270
+interface Location
+latitude: number;
+longitude: number;
+altitude: number;
+enum QualityLevel
+QUALITY_LEVEL_HIGH = 0
+QUALITY_LEVEL_MEDIUM = 1
+QUALITY_LEVEL_LOW = 2
+interface PhotoCaptureSetting
+quality?: QualityLevel;
+rotation?: ImageRotation;
+location?: Location;
+mirror?: boolean;
+interface Photo
+main: image.Image;
+release(): Promise<void>;
+interface PhotoOutput
+capture(callback: AsyncCallback<void>): void;
+capture(): Promise<void>;
+capture(setting: PhotoCaptureSetting, callback: AsyncCallback<void>): void;
+capture(setting: PhotoCaptureSetting): Promise<void>;
+on(type: 'photoAvailable', callback: AsyncCallback<Photo>): void;
+off(type: 'photoAvailable', callback?: AsyncCallback<Photo>): void;
+on(type: 'photoAssetAvailable', callback: AsyncCallback<photoAccessHelper.PhotoAsset>): void;
+off(type: 'photoAssetAvailable', callback?: AsyncCallback<photoAccessHelper.PhotoAsset>): void;
+isMirrorSupported(): boolean;
+on(type: 'captureStart', callback: AsyncCallback<number>): void;
+off(type: 'captureStart', callback?: AsyncCallback<number>): void;
+on(type: 'captureStartWithInfo', callback: AsyncCallback<CaptureStartInfo>): void;
+off(type: 'captureStartWithInfo', callback?: AsyncCallback<CaptureStartInfo>): void;
+on(type: 'frameShutter', callback: AsyncCallback<FrameShutterInfo>): void;
+off(type: 'frameShutter', callback?: AsyncCallback<FrameShutterInfo>): void;
+on(type: 'frameShutterEnd', callback: AsyncCallback<FrameShutterEndInfo>): void;
+off(type: 'frameShutterEnd', callback?: AsyncCallback<FrameShutterEndInfo>): void;
+on(type: 'captureEnd', callback: AsyncCallback<CaptureEndInfo>): void;
+off(type: 'captureEnd', callback?: AsyncCallback<CaptureEndInfo>): void;
+on(type: 'captureReady', callback: AsyncCallback<void>): void;
+off(type: 'captureReady', callback?: AsyncCallback<void>): void;
+on(type: 'estimatedCaptureDuration', callback: AsyncCallback<number>): void;
+off(type: 'estimatedCaptureDuration', callback?: AsyncCallback<number>): void;
+on(type: 'error', callback: ErrorCallback): void;
+off(type: 'error', callback?: ErrorCallback): void;
+isMovingPhotoSupported(): boolean;
+enableMovingPhoto(enabled: boolean): void;
+interface FrameShutterInfo
+captureId: number;
+timestamp: number;
+interface FrameShutterEndInfo
+captureId: number;
+interface CaptureStartInfo
+captureId: number;
+time: number;
+interface CaptureEndInfo
+captureId: number;
+frameCount: number;
+interface VideoOutput
+start(callback: AsyncCallback<void>): void;
+start(): Promise<void>;
+stop(callback: AsyncCallback<void>): void;
+stop(): Promise<void>;
+getSupportedFrameRates(): Array<FrameRateRange>;
+setFrameRate(minFps: number, maxFps: number): void;
+getActiveFrameRate(): FrameRateRange;
+on(type: 'frameStart', callback: AsyncCallback<void>): void;
+off(type: 'frameStart', callback?: AsyncCallback<void>): void;
+on(type: 'frameEnd', callback: AsyncCallback<void>): void;
+off(type: 'frameEnd', callback?: AsyncCallback<void>): void;
+on(type: 'error', callback: ErrorCallback): void;
+off(type: 'error', callback?: ErrorCallback): void;
+enum MetadataObjectType
+FACE_DETECTION = 0
+interface Rect
+topLeftX: number;
+topLeftY: number;
+width: number;
+height: number;
+interface MetadataObject
+readonly type: MetadataObjectType;
+readonly timestamp: number;
+readonly boundingBox: Rect;
+interface MetadataOutput
+start(callback: AsyncCallback<void>): void;
+start(): Promise<void>;
+stop(callback: AsyncCallback<void>): void;
+stop(): Promise<void>;
+on(type: 'metadataObjectsAvailable', callback: AsyncCallback<Array<MetadataObject>>): void;
+off(type: 'metadataObjectsAvailable', callback?: AsyncCallback<Array<MetadataObject>>): void;
+on(type: 'error', callback: ErrorCallback): void;
+off(type: 'error', callback?: ErrorCallback): void;
+
+
+function createPurchase(context: common.UIAbilityContext, parameter: PurchaseParameter): Promise<CreatePurchaseResult>;
+
+function createPurchase(context: common.UIAbilityContext, parameter: PurchaseParameter, callback: AsyncCallback<CreatePurchaseResult>): void;
+
+distributedKVStore
+
+util.TextDecoder
+
+decodeWithStream(input: Uint8Array, options?: DecodeWithStreamOptions): string;
+
+encodeToStringSync(src: Uint8Array, options?: Type): string;
+encode(src: Uint8Array, options?: Type): Promise<Uint8Array>;
+encodeSync(src: Uint8Array, options?: Type): Uint8Array;
+encodeToString(src: Uint8Array, options?: Type): Promise<string>;
+decode(src: Uint8Array | string, options?: Type): Promise<Uint8Array>;
+constructor(encoding?: string);
+write(chunk: string | Uint8Array): string;
+end(chunk?: string | Uint8Array): string;
+
+execute
+
+executeSync
+
+xml.XmlPullParser.parse
+
+addComponentContent
+
+SystemCapability.Security.TrustedAppService.Core
+
+WaterFlowLayoutMode.SLIDING_WINDOW
+
+flingSpeedLimit
+
+RichEditor
+
+promptAction.showToast
+
+LocationButton
+
+SaveButton
+
+PasteButton
+
+PREPARE_CONTINUATION = 10
+
+function getCaptionsManager(): CaptionsManager;
+function getCaptionsManager(): CaptionsManager;
+on(type: 'enableChange', callback: Callback<boolean>): void;
+on(type: 'enableChange', callback: Callback<boolean>): void;
+on(type: 'styleChange', callback: Callback<CaptionsStyle>): void;
+on(type: 'styleChange', callback: Callback<CaptionsStyle>): void;
+off(type: 'enableChange', callback?: Callback<boolean>): void;
+off(type: 'enableChange', callback?: Callback<boolean>): void;
+off(type: 'styleChange', callback?: Callback<CaptionsStyle>): void;
+off(type: 'styleChange', callback?: Callback<CaptionsStyle>): void;
+onConnect(): void;
+onConnect(): void;
+onDisconnect(): void;
+onDisconnect(): void;
+onAccessibilityEvent(event: AccessibilityEvent): void;
+onAccessibilityEvent(event: AccessibilityEvent): void;
+onKeyEvent(keyEvent: KeyEvent): boolean;
+onKeyEvent(keyEvent: KeyEvent): boolean;
+setTargetBundleName(targetNames: Array<string>, callback: AsyncCallback<void>): void;
+setTargetBundleName(targetNames: Array<string>, callback: AsyncCallback<void>): void;
+setTargetBundleName(targetNames: Array<string>): Promise<void>;
+setTargetBundleName(targetNames: Array<string>): Promise<void>;
+getFocusElement(isAccessibilityFocus: boolean, callback: AsyncCallback<AccessibilityElement>): void;
+getFocusElement(isAccessibilityFocus: boolean, callback: AsyncCallback<AccessibilityElement>): void;
+getFocusElement(isAccessibilityFocus?: boolean): Promise<AccessibilityElement>;
+getFocusElement(isAccessibilityFocus?: boolean): Promise<AccessibilityElement>;
+getFocusElement(callback: AsyncCallback<AccessibilityElement>): void;
+getFocusElement(callback: AsyncCallback<AccessibilityElement>): void;
+getWindowRootElement(windowId: number, callback: AsyncCallback<AccessibilityElement>): void;
+getWindowRootElement(windowId: number, callback: AsyncCallback<AccessibilityElement>): void;
+getWindowRootElement(windowId?: number): Promise<AccessibilityElement>;
+getWindowRootElement(windowId?: number): Promise<AccessibilityElement>;
+getWindowRootElement(callback: AsyncCallback<AccessibilityElement>): void;
+getWindowRootElement(callback: AsyncCallback<AccessibilityElement>): void;
+getWindows(displayId: number, callback: AsyncCallback<Array<AccessibilityElement>>): void;
+getWindows(displayId: number, callback: AsyncCallback<Array<AccessibilityElement>>): void;
+getWindows(displayId?: number): Promise<Array<AccessibilityElement>>;
+getWindows(displayId?: number): Promise<Array<AccessibilityElement>>;
+getWindows(callback: AsyncCallback<Array<AccessibilityElement>>): void;
+getWindows(callback: AsyncCallback<Array<AccessibilityElement>>): void;
+injectGestureSync(gesturePath: GesturePath): void;
+injectGestureSync(gesturePath: GesturePath): void;
+attributeNames<T extends keyof ElementAttributeValues>(callback: AsyncCallback<Array<T>>): void;
+attributeNames<T extends keyof ElementAttributeValues>(callback: AsyncCallback<Array<T>>): void;
+attributeNames<T extends keyof ElementAttributeValues>(): Promise<Array<T>>;
+attributeNames<T extends keyof ElementAttributeValues>(): Promise<Array<T>>;
+attributeValue<T extends keyof ElementAttributeValues>(attributeName: T, callback: AsyncCallback<ElementAttributeValues[T]>): void;
+attributeValue<T extends keyof ElementAttributeValues>(attributeName: T, callback: AsyncCallback<ElementAttributeValues[T]>): void;
+attributeValue<T extends keyof ElementAttributeValues>(attributeName: T): Promise<ElementAttributeValues[T]>;
+attributeValue<T extends keyof ElementAttributeValues>(attributeName: T): Promise<ElementAttributeValues[T]>;
+actionNames(callback: AsyncCallback<Array<string>>): void;
+actionNames(callback: AsyncCallback<Array<string>>): void;
+actionNames(): Promise<Array<string>>;
+actionNames(): Promise<Array<string>>;
+performAction(actionName: string, parameters: object, callback: AsyncCallback<void>): void;
+performAction(actionName: string, parameters: object, callback: AsyncCallback<void>): void;
+performAction(actionName: string, parameters?: object): Promise<void>;
+performAction(actionName: string, parameters?: object): Promise<void>;
+performAction(actionName: string, callback: AsyncCallback<void>): void;
+performAction(actionName: string, callback: AsyncCallback<void>): void;
+findElement(type: 'content', condition: string, callback: AsyncCallback<Array<AccessibilityElement>>): void;
+findElement(type: 'content', condition: string, callback: AsyncCallback<Array<AccessibilityElement>>): void;
+findElement(type: 'content', condition: string): Promise<Array<AccessibilityElement>>;
+findElement(type: 'content', condition: string): Promise<Array<AccessibilityElement>>;
+findElement(type: 'focusType', condition: FocusType, callback: AsyncCallback<AccessibilityElement>): void;
+findElement(type: 'focusType', condition: FocusType, callback: AsyncCallback<AccessibilityElement>): void;
+findElement(type: 'focusType', condition: FocusType): Promise<AccessibilityElement>;
+findElement(type: 'focusType', condition: FocusType): Promise<AccessibilityElement>;
+findElement(type: 'focusDirection', condition: FocusDirection, callback: AsyncCallback<AccessibilityElement>): void;
+findElement(type: 'focusDirection', condition: FocusDirection, callback: AsyncCallback<AccessibilityElement>): void;
+findElement(type: 'focusDirection', condition: FocusDirection): Promise<AccessibilityElement>;
+findElement(type: 'focusDirection', condition: FocusDirection): Promise<AccessibilityElement>;
+getCursorPosition(callback: AsyncCallback<number>): void;
+getCursorPosition(): Promise<number>;
+findElement(type: 'textType', condition: string): Promise<Array<AccessibilityElement>>;
+findElement(type: 'elementId', condition: number): Promise<AccessibilityElement>;
+
+
+function insertData(options: Options, data: UnifiedData, callback: AsyncCallback<string>): void;
+function insertData(options: Options, data: UnifiedData, callback: AsyncCallback<string>): void;
+function insertData(options: Options, data: UnifiedData): Promise<string>;
+function insertData(options: Options, data: UnifiedData): Promise<string>;
+function updateData(options: Options, data: UnifiedData, callback: AsyncCallback<void>): void;
+function updateData(options: Options, data: UnifiedData, callback: AsyncCallback<void>): void;
+function updateData(options: Options, data: UnifiedData): Promise<void>;
+function updateData(options: Options, data: UnifiedData): Promise<void>;
+function queryData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void;
+function queryData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void;
+function queryData(options: Options): Promise<Array<UnifiedData>>;
+function queryData(options: Options): Promise<Array<UnifiedData>>;
+function deleteData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void;
+function deleteData(options: Options, callback: AsyncCallback<Array<UnifiedData>>): void;
+function deleteData(options: Options): Promise<Array<UnifiedData>>;
+function deleteData(options: Options): Promise<Array<UnifiedData>>;
+enum SubscribeType
+enum SubscribeType
+SUBSCRIBE_TYPE_REMOTE = 0
+SUBSCRIBE_TYPE_REMOTE = 0
+enum DistributedType
+enum DistributedType
+DISTRIBUTED_DEVICE
+DISTRIBUTED_DEVICE
+
+function executeDelayed(delayTime: number, task: Task, priority?: Priority): Promise<Object>;
+
+clear(callback: AsyncCallback<void>): void;
+clear(callback: AsyncCallback<void>): void;
+getPasteData(callback: AsyncCallback<PasteData>): void;
+getPasteData(callback: AsyncCallback<PasteData>): void;
+function download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void;
+function download(config: DownloadConfig, callback: AsyncCallback<DownloadTask>): void;
+function download(config: DownloadConfig): Promise<DownloadTask>;
+function download(config: DownloadConfig): Promise<DownloadTask>;
+function upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void;
+function upload(config: UploadConfig, callback: AsyncCallback<UploadTask>): void;
+function upload(config: UploadConfig): Promise<UploadTask>;
+function upload(config: UploadConfig): Promise<UploadTask>;
+remove(callback: AsyncCallback<boolean>): void;
+remove(callback: AsyncCallback<boolean>): void;
+remove(): Promise<boolean>;
+remove(): Promise<boolean>;
+pause(callback: AsyncCallback<void>): void;
+pause(callback: AsyncCallback<void>): void;
+pause(): Promise<void>;
+pause(): Promise<void>;
+resume(callback: AsyncCallback<void>): void;
+resume(callback: AsyncCallback<void>): void;
+resume(): Promise<void>;
+resume(): Promise<void>;
+query(callback: AsyncCallback<DownloadInfo>): void;
+query(callback: AsyncCallback<DownloadInfo>): void;
+query(): Promise<DownloadInfo>;
+query(): Promise<DownloadInfo>;
+queryMimeType(callback: AsyncCallback<string>): void;
+queryMimeType(callback: AsyncCallback<string>): void;
+queryMimeType(): Promise<string>;
+queryMimeType(): Promise<string>;
+remove(callback: AsyncCallback<boolean>): void;
+remove(callback: AsyncCallback<boolean>): void;
+remove(): Promise<boolean>;
+remove(): Promise<boolean>;
+const EXCEPTION_PERMISSION: number;
+const EXCEPTION_PERMISSION: number;
+const EXCEPTION_PARAMCHECK: number;
+const EXCEPTION_PARAMCHECK: number;
+const EXCEPTION_UNSUPPORTED: number;
+const EXCEPTION_UNSUPPORTED: number;
+const EXCEPTION_FILEIO: number;
+const EXCEPTION_FILEIO: number;
+const EXCEPTION_FILEPATH: number;
+const EXCEPTION_FILEPATH: number;
+const EXCEPTION_SERVICE: number;
+const EXCEPTION_SERVICE: number;
+const EXCEPTION_OTHERS: number;
+const EXCEPTION_OTHERS: number;
+const NETWORK_MOBILE: number;
+const NETWORK_MOBILE: number;
+const NETWORK_WIFI: number;
+const NETWORK_WIFI: number;
+const ERROR_CANNOT_RESUME: number;
+const ERROR_CANNOT_RESUME: number;
+const ERROR_DEVICE_NOT_FOUND: number;
+const ERROR_DEVICE_NOT_FOUND: number;
+const ERROR_FILE_ALREADY_EXISTS: number;
+const ERROR_FILE_ALREADY_EXISTS: number;
+const ERROR_FILE_ERROR: number;
+const ERROR_FILE_ERROR: number;
+const ERROR_HTTP_DATA_ERROR: number;
+const ERROR_HTTP_DATA_ERROR: number;
+const ERROR_INSUFFICIENT_SPACE: number;
+const ERROR_INSUFFICIENT_SPACE: number;
+const ERROR_TOO_MANY_REDIRECTS: number;
+const ERROR_TOO_MANY_REDIRECTS: number;
+const ERROR_UNHANDLED_HTTP_CODE: number;
+const ERROR_UNHANDLED_HTTP_CODE: number;
+const ERROR_UNKNOWN: number;
+const ERROR_UNKNOWN: number;
+const ERROR_OFFLINE: number;
+const ERROR_OFFLINE: number;
+const ERROR_UNSUPPORTED_NETWORK_TYPE: number;
+const ERROR_UNSUPPORTED_NETWORK_TYPE: number;
+const PAUSED_QUEUED_FOR_WIFI: number;
+const PAUSED_QUEUED_FOR_WIFI: number;
+const PAUSED_WAITING_FOR_NETWORK: number;
+const PAUSED_WAITING_FOR_NETWORK: number;
+const PAUSED_WAITING_TO_RETRY: number;
+const PAUSED_WAITING_TO_RETRY: number;
+const PAUSED_BY_USER: number;
+const PAUSED_BY_USER: number;
+const PAUSED_UNKNOWN: number;
+const PAUSED_UNKNOWN: number;
+const SESSION_SUCCESSFUL: number;
+const SESSION_SUCCESSFUL: number;
+const SESSION_RUNNING: number;
+const SESSION_RUNNING: number;
+const SESSION_PENDING: number;
+const SESSION_PENDING: number;
+const SESSION_PAUSED: number;
+const SESSION_PAUSED: number;
+const SESSION_FAILED: number;
+const SESSION_FAILED: number;
+url: string;
+url: string;
+header?: Object;
+header?: Object;
+enableMetered?: boolean;
+enableMetered?: boolean;
+enableRoaming?: boolean;
+enableRoaming?: boolean;
+description?: string;
+description?: string;
+networkType?: number;
+networkType?: number;
+filePath?: string;
+filePath?: string;
+title?: string;
+title?: string;
+background?: boolean;
+background?: boolean;
+description: string;
+description: string;
+downloadedBytes: number;
+downloadedBytes: number;
+downloadId: number;
+downloadId: number;
+failedReason: number;
+failedReason: number;
+fileName: string;
+fileName: string;
+filePath: string;
+filePath: string;
+pausedReason: number;
+pausedReason: number;
+status: number;
+status: number;
+targetURI: string;
+targetURI: string;
+downloadTitle: string;
+downloadTitle: string;
+downloadTotalBytes: number;
+downloadTotalBytes: number;
+on(type: 'progress', callback: (receivedSize: number, totalSize: number) => void): void;
+on(type: 'progress', callback: (receivedSize: number, totalSize: number) => void): void;
+off(type: 'progress', callback?: (receivedSize: number, totalSize: number) => void): void;
+off(type: 'progress', callback?: (receivedSize: number, totalSize: number) => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+on(type: 'complete' | 'pause' | 'remove', callback: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+off(type: 'complete' | 'pause' | 'remove', callback?: () => void): void;
+on(type: 'fail', callback: (err: number) => void): void;
+on(type: 'fail', callback: (err: number) => void): void;
+off(type: 'fail', callback?: (err: number) => void): void;
+off(type: 'fail', callback?: (err: number) => void): void;
+filename: string;
+filename: string;
+name: string;
+name: string;
+uri: string;
+uri: string;
+type: string;
+type: string;
+name: string;
+name: string;
+value: string;
+value: string;
+url: string;
+url: string;
+header: Object;
+header: Object;
+method: string;
+method: string;
+files: Array<File>;
+files: Array<File>;
+data: Array<RequestData>;
+data: Array<RequestData>;
+path: string;
+path: string;
+responseCode: number;
+responseCode: number;
+message: string;
+message: string;
+on(type: 'progress', callback: (uploadedSize: number, totalSize: number) => void): void;
+on(type: 'progress', callback: (uploadedSize: number, totalSize: number) => void): void;
+off(type: 'progress', callback?: (uploadedSize: number, totalSize: number) => void): void;
+off(type: 'progress', callback?: (uploadedSize: number, totalSize: number) => void): void;
+on(type: 'headerReceive', callback: (header: object) => void): void;
+on(type: 'headerReceive', callback: (header: object) => void): void;
+off(type: 'headerReceive', callback?: (header: object) => void): void;
+off(type: 'headerReceive', callback?: (header: object) => void): void;
+on(type: 'complete' | 'fail', callback: Callback<Array<TaskState>>): void;
+on(type: 'complete' | 'fail', callback: Callback<Array<TaskState>>): void;
+on(type: 'complete' | 'fail', callback: Callback<Array<TaskState>>): void;
+on(type: 'complete' | 'fail', callback: Callback<Array<TaskState>>): void;
+off(type: 'complete' | 'fail', callback?: Callback<Array<TaskState>>): void;
+off(type: 'complete' | 'fail', callback?: Callback<Array<TaskState>>): void;
+off(type: 'complete' | 'fail', callback?: Callback<Array<TaskState>>): void;
+off(type: 'complete' | 'fail', callback?: Callback<Array<TaskState>>): void;
+
+enum EffectSuggestionType
+EFFECT_SUGGESTION_NONE = 0
+EFFECT_SUGGESTION_PORTRAIT = 1
+EFFECT_SUGGESTION_FOOD = 2
+EFFECT_SUGGESTION_SKY = 3
+EFFECT_SUGGESTION_SUNRISE_SUNSET = 4
+class EffectSuggestionStatus
+type: EffectSuggestionType;
+status: boolean;
+
+static create(): Promise<SkeletonDetector>;
+static create(): Promise<SkeletonDetector>;
+function compareFaces(visionInfo1: VisionInfo, visionInfo2: VisionInfo): Promise<FaceCompareResult>;
+function compareFaces(visionInfo1: VisionInfo, visionInfo2: VisionInfo): Promise<FaceCompareResult>;
+function detect(visionInfo: VisionInfo): Promise<Array<Face>>;
+function detect(visionInfo: VisionInfo): Promise<Array<Face>>;
+function doSegmentation(visionInfo: VisionInfo, config?: SegmentationConfig): Promise<SegmentationResult>;
+function doSegmentation(visionInfo: VisionInfo, config?: SegmentationConfig): Promise<SegmentationResult>;
+
+function init(): Promise<boolean>;
+function release(): Promise<boolean>;
+function getWordSegment(text: string): Promise<Array<WordSegment>>;
+function getEntity(text: string, entityConfig?: EntityConfig): Promise<Array<Entity>>;
+
+declare namespace mediaLibrary
+function getMediaLibrary(): MediaLibrary;
+function getMediaLibrary(context: Context): MediaLibrary;
+enum MediaType
+FILE = 0
+IMAGE
+VIDEO
+AUDIO
+interface MediaAssetOption
+src: string;
+mimeType: string;
+relativePath?: string;
+interface MediaSelectOption
+type: 'image' | 'video' | 'media';
+count: number;
+interface FileAsset
+readonly id: number;
+readonly uri: string;
+readonly mimeType: string;
+readonly mediaType: MediaType;
+displayName: string;
+title: string;
+relativePath: string;
+readonly parent: number;
+readonly size: number;
+readonly dateAdded: number;
+readonly dateModified: number;
+readonly dateTaken: number;
+readonly artist: string;
+readonly audioAlbum: string;
+readonly width: number;
+readonly height: number;
+orientation: number;
+readonly duration: number;
+readonly albumId: number;
+readonly albumUri: string;
+readonly albumName: string;
+isDirectory(callback: AsyncCallback<boolean>): void;
+isDirectory(): Promise<boolean>;
+commitModify(callback: AsyncCallback<void>): void;
+commitModify(): Promise<void>;
+open(mode: string, callback: AsyncCallback<number>): void;
+open(mode: string): Promise<number>;
+close(fd: number, callback: AsyncCallback<void>): void;
+close(fd: number): Promise<void>;
+getThumbnail(callback: AsyncCallback<image.PixelMap>): void;
+getThumbnail(size: Size, callback: AsyncCallback<image.PixelMap>): void;
+getThumbnail(size?: Size): Promise<image.PixelMap>;
+favorite(isFavorite: boolean, callback: AsyncCallback<void>): void;
+favorite(isFavorite: boolean): Promise<void>;
+isFavorite(callback: AsyncCallback<boolean>): void;
+isFavorite(): Promise<boolean>;
+trash(isTrash: boolean, callback: AsyncCallback<void>): void;
+trash(isTrash: boolean): Promise<void>;
+isTrash(callback: AsyncCallback<boolean>): void;
+isTrash(): Promise<boolean>;
+enum FileKey
+ID = "file_id"
+RELATIVE_PATH = "relative_path"
+DISPLAY_NAME = "display_name"
+PARENT = "parent"
+MIME_TYPE = "mime_type"
+MEDIA_TYPE = "media_type"
+SIZE = "size"
+DATE_ADDED = "date_added"
+DATE_MODIFIED = "date_modified"
+DATE_TAKEN = "date_taken"
+TITLE = "title"
+ARTIST = "artist"
+AUDIOALBUM = "audio_album"
+DURATION = "duration"
+WIDTH = "width"
+HEIGHT = "height"
+ORIENTATION = "orientation"
+ALBUM_ID = "bucket_id"
+ALBUM_NAME = "bucket_display_name"
+interface MediaFetchOptions
+selections: string;
+selectionArgs: Array<string>;
+order?: string;
+uri?: string;
+networkId?: string;
+extendArgs?: string;
+interface FetchFileResult
+getCount(): number;
+isAfterLast(): boolean;
+close(): void;
+getFirstObject(callback: AsyncCallback<FileAsset>): void;
+getFirstObject(): Promise<FileAsset>;
+getNextObject(callback: AsyncCallback<FileAsset>): void;
+getNextObject(): Promise<FileAsset>;
+getLastObject(callback: AsyncCallback<FileAsset>): void;
+getLastObject(): Promise<FileAsset>;
+getPositionObject(index: number, callback: AsyncCallback<FileAsset>): void;
+getPositionObject(index: number): Promise<FileAsset>;
+getAllObject(callback: AsyncCallback<Array<FileAsset>>): void;
+getAllObject(): Promise<Array<FileAsset>>;
+interface Album
+readonly albumId: number;
+albumName: string;
+readonly albumUri: string;
+readonly dateModified: number;
+readonly count: number;
+readonly relativePath: string;
+readonly coverUri: string;
+commitModify(callback: AsyncCallback<void>): void;
+commitModify(): Promise<void>;
+getFileAssets(callback: AsyncCallback<FetchFileResult>): void;
+getFileAssets(options: MediaFetchOptions, callback: AsyncCallback<FetchFileResult>): void;
+getFileAssets(options?: MediaFetchOptions): Promise<FetchFileResult>;
+enum DirectoryType
+DIR_CAMERA = 0
+DIR_VIDEO
+DIR_IMAGE
+DIR_AUDIO
+DIR_DOCUMENTS
+DIR_DOWNLOAD
+interface MediaLibrary
+getPublicDirectory(type: DirectoryType, callback: AsyncCallback<string>): void;
+getPublicDirectory(type: DirectoryType): Promise<string>;
+getFileAssets(options: MediaFetchOptions, callback: AsyncCallback<FetchFileResult>): void;
+getFileAssets(options: MediaFetchOptions): Promise<FetchFileResult>;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+on(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+off(type: 'deviceChange' | 'albumChange' | 'imageChange' | 'audioChange' | 'videoChange' | 'fileChange' | 'remoteFileChange', callback?: Callback<void>): void;
+createAsset(mediaType: MediaType, displayName: string, relativePath: string, callback: AsyncCallback<FileAsset>): void;
+createAsset(mediaType: MediaType, displayName: string, relativePath: string): Promise<FileAsset>;
+getAlbums(options: MediaFetchOptions, callback: AsyncCallback<Array<Album>>): void;
+getAlbums(options: MediaFetchOptions): Promise<Array<Album>>;
+storeMediaAsset(option: MediaAssetOption, callback: AsyncCallback<string>): void;
+storeMediaAsset(option: MediaAssetOption): Promise<string>;
+startImagePreview(images: Array<string>, index: number, callback: AsyncCallback<void>): void;
+startImagePreview(images: Array<string>, callback: AsyncCallback<void>): void;
+startImagePreview(images: Array<string>, index?: number): Promise<void>;
+startMediaSelect(option: MediaSelectOption, callback: AsyncCallback<Array<string>>): void;
+startMediaSelect(option: MediaSelectOption): Promise<Array<string>>;
+release(callback: AsyncCallback<void>): void;
+release(): Promise<void>;
+interface Size
+width: number;
+height: number;
+
+bundleManager
+TextEncoder.encodeInto
+
+encodeToStringSync(src: Uint8Array, options?: Type): string;
+encode(src: Uint8Array, options?: Type): Promise<Uint8Array>;
+	
+encodeSync(src: Uint8Array, options?: Type): Uint8Array;	
+encodeToString(src: Uint8Array, options?: Type): Promise<string>;
+decode(src: Uint8Array | string, options?: Type): Promise<Uint8Array>;
+	
+constructor(encoding?: string);
+write(chunk: string | Uint8Array): string;
+end(chunk?: string | Uint8Array): string;
+
+JSON.parse
+ASON.parse
+util.json.parse
+
+clipToFrame
+
+ohos.arkui.advanced.ChipGroup
+setTypingStyle
+PlaceHolderStyle
+MenuItem
+Repeat
+promptText
+Web#onBeforeUnload(callback: Callback<OnBeforeUnloadEvent, boolean>)
+
+promptAction.showToast	
+bindPopup
+
+fileAccess
+
+commonType
+
+data_object
+
+OH_Drawing_RegisterFont
+
+OH_Drawing_RegisterFontBuffer
+
+TreeMap.clear
+
+TreeSet.clear
+
+TreeMap.setAll
+TreeMap.hasKey
+TreeSet.has
+append
+onTimer
+RichEditorSpanType
+
+measureText
+measureTextSize
+
+ohos.multimedia.medialibrary
+
+ValueType
+
+TypedArray
+
+setWindowSystemBarEnable
+
+setSystemBarEnable
+
+ohos.useriam.userAuthIcon
+
+friction
+
+ListItemStyle
+
+constraintSize
+
+LocationButton
+
+SaveButton
+
+PasteButton

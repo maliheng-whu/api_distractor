@@ -1,0 +1,45 @@
+util.Base64Helper
+
+encodeToStringSync(src: Uint8Array, options?: Type): string;
+
+参数异常由undefined变更为401。
+
+util.Base64Helper
+
+encode(src: Uint8Array, options?: Type): Promise<Uint8Array>;
+
+参数异常由undefined变更为401。
+
+util.Base64Helper
+
+encodeSync(src: Uint8Array, options?: Type): Uint8Array;
+
+参数异常由undefined变更为401。
+
+util.Base64Helper
+
+encodeToString(src: Uint8Array, options?: Type): Promise<string>;
+
+参数异常由undefined变更为401。
+
+util.Base64Helper
+
+decode(src: Uint8Array | string, options?: Type): Promise<Uint8Array>;
+
+参数异常由undefined变更为401。
+
+util.StringDecoder
+
+constructor(encoding?: string);
+
+参数异常由undefined变更为401。
+
+util.StringDecoder
+
+write(chunk: string | Uint8Array): string;
+
+参数异常由undefined变更为401。
+
+util.StringDecoder
+
+end(chunk?: string | Uint8Array): string;
